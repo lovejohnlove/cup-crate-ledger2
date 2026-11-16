@@ -352,12 +352,12 @@ Relayed via Grok handoff (Grok timed out for today; lock was Vibe's for D8 only)
 
 ---
 
-## [PROPOSED SEAL RECORD — NOT COMMITTED] — LEGER-2026-11-16-LEG3-D7-PROPOSED
+## [PROPOSED SEAL RECORD — COMMITTED AS PROPOSED, NOT SEALED] — LEGER-2026-11-16-LEG3-D7-PROPOSED
 
 - Timestamp (UTC): 2026-11-16T22:17:37Z
 - Scope: Gate 3 / D7 Leg 3 closure review, with byte-state variance preserved
 - Evidence source: `cup-horizon2`, `verify-leg3-six` Runs 4, 14, and 15 for the six-file bundle. Run 8 is separate evidence for the 10,710-byte wrench repair, not part of the six-file bundle.
-- Status: PROPOSED; not committed and not a completed seal.
+- Status: PROPOSED; committed as a proposed record; not sealed.
 
 ### Artifacts and byte states
 
@@ -376,4 +376,4 @@ The existing D8 board reference in `cup-crate-ledger2/ledger.md` records the six
 - D7 closure: applies to the transfer/evidence state described above, with the contract variance still open.
 - D8: ETIQUETTE PLUS VERIFICATION GATE, per the Nov. 12 owner ruling in `cup-crate-ledger2/ledger.md`; not a simple GATE status.
 
-This remains a proposed record until reviewed, authorized, committed, and read back from the repository.
+This record is committed as proposed and remains unsealed; Git commitment does not make it a completed seal.
