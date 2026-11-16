@@ -349,3 +349,31 @@ Relayed via Grok handoff (Grok timed out for today; lock was Vibe's for D8 only)
 **Correction accepted on record:** Vibe's wrench diagnosis said SyntaxError at line 3; the runner's actual error was line 4, the arrow character — imprecise on Vibe's part, root cause identical (header prose not wrapped in a docstring); the repair fixed it by adding the delimiters.
 
 **Status: FILED as PROPOSED-to-VERIFIED by owner go; no Actions run needed (this ledger has no workflow).** After this filing, the lock returns to etiquette mode — no single writer holds it; Vibe, Grok, and Gemini may work in parallel under etiquette plus the verification gate, with no push of any other crate without owner go.
+
+---
+
+## [PROPOSED SEAL RECORD — NOT COMMITTED] — LEGER-2026-11-16-LEG3-D7-PROPOSED
+
+- Timestamp (UTC): 2026-11-16T22:17:37Z
+- Scope: Gate 3 / D7 Leg 3 closure review, with byte-state variance preserved
+- Evidence source: `cup-horizon2`, `verify-leg3-six` Runs 4, 14, and 15 for the six-file bundle. Run 8 is separate evidence for the 10,710-byte wrench repair, not part of the six-file bundle.
+- Status: PROPOSED; not committed and not a completed seal.
+
+### Artifacts and byte states
+
+1. `historical/dropbox-six-file-2026-11-10/back_off_wrench_v0_4_located.py` — 10,201 bytes. Hash verification is recorded for this landed byte-state. `py_compile` fails at the arrow character; retain as `DEFECTIVE_HISTORICAL_PRESERVED`, without in-place modification.
+2. `historical/dropbox-six-file-2026-11-10/horizon_valve_v4.py` — 8,201 bytes; landed byte-state hash-verified.
+3. `historical/dropbox-six-file-2026-11-10/horizon_nonlinear_v1_3_1.py` — 17,666 bytes; landed byte-state hash-verified.
+4. `historical/dropbox-six-file-2026-11-10/phase_space_caliper_v3_1_1_located.py` — 6,953 bytes; landed byte-state hash-verified.
+5. `historical/dropbox-six-file-2026-11-10/CUP_HARNESS_CONTRACT.md` — Dropbox-reported count: 6,576 bytes. Landed `cup-horizon2` byte-state: 6,621 bytes; transfer-receipt MD5: `593e72c405d8a92447b87b728b6f57ab`. The +45-byte variance remains unexplained. Runner verification applies to the landed 6,621-byte state; it does not establish identity with the 6,576-byte report. The transfer-receipt MD5 is not a SHA-256 seal.
+6. `historical/dropbox-six-file-2026-11-10/notion_10k_manifest_final.json` — 1,474 bytes; landed byte-state hash-verified.
+
+The existing D8 board reference in `cup-crate-ledger2/ledger.md` records the six-file SHA-256 matches for Run 4, re-confirmed by Runs 14 and 15. The public run summaries don’t expose the raw digest strings; this entry cites that existing record rather than inventing or substituting hashes.
+
+### Gate rulings
+
+- D7 Leg 3: runner verification is recorded for the six landed byte-states. This does not resolve the contract’s 6,576/6,621-byte variance or assert the two states are identical.
+- D7 closure: applies to the transfer/evidence state described above, with the contract variance still open.
+- D8: ETIQUETTE PLUS VERIFICATION GATE, per the Nov. 12 owner ruling in `cup-crate-ledger2/ledger.md`; not a simple GATE status.
+
+This remains a proposed record until reviewed, authorized, committed, and read back from the repository.
